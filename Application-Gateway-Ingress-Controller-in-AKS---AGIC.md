@@ -5,8 +5,11 @@ The Application Gateway Ingress Controller (AGIC) is a Kubernetes application, w
 
 # Set up
 •AKS Add-On Greenfield Deployment: Instructions on installing AGIC add-on, AKS, and Application Gateway on blank-slate infrastructure.
+
 •AKS Add-On Brownfield Deployment: Install AGIC add-on on an AKS cluster with an existing Application Gateway.
+
 •Helm Greenfield Deployment: Install AGIC through Helm, new AKS cluster, and new Application Gateway on blank-slate infrastructure.
+
 •Helm Brownfield Deployment: Deploy AGIC through Helm on an existing AKS cluster and Application Gateway.
 
 # Troubleshooting
