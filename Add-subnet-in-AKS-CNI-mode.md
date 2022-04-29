@@ -34,4 +34,7 @@ Option, add the new address range in the VNET address range, if there is the VNE
 
 https://docs.microsoft.com/en-us/azure/aks/configure-azure-cni#configure-maximum---existing-clusters
 
+## Attention
+from VNET level, all subnet in a VNET could communicate well but in AKS you may hit unexpected error when add new subnet into a VNET.
+It's always recommended to recreate new cluster with better CNI/ip address design.
 
