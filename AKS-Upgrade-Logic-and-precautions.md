@@ -54,12 +54,17 @@ In summary, from the above behavior we can conclude that the pods would be resta
 
 # Precautions
 For CNI based AKS, pay attention about subnet address
+
 https://docs.azure.cn/zh-cn/aks/configure-azure-cni#plan-ip-addressing-for-your-cluster
+
 PDB in cluster
+
 #kubectl get poddisruptionbudgets
+
 https://kubernetes.io/docs/tasks/run-application/configure-pdb/
+
 resource limitations
+
 #kubectl top
 
-only 
-Our documents should be modified to reflect accurate information on the process followed in both scenarios. You can refer to the attached files for nodes status during the upgrade in both scenarios. 
+
