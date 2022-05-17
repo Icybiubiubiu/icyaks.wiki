@@ -22,7 +22,7 @@ Unattended upgrades apply updates to the Linux node OS, **but the image used to 
  
  
 #Deploy:
-# Add the Kured Helm repository
+#Add the Kured Helm repository
 helm repo add kured https://weaveworks.github.io/kured
  
 # Update your local Helm chart repository cache
