@@ -38,3 +38,6 @@ https://docs.microsoft.com/en-us/azure/aks/configure-azure-cni#configure-maximum
 from VNET level, all subnet in a VNET could communicate well but in AKS you may hit unexpected error when add new subnet into a VNET.
 It's always recommended to recreate new cluster with better CNI/ip address design.
 
+## Updated in Nov 2022.
+This can be taken as an official method.
+
