@@ -2,6 +2,8 @@
 
 (combined from similar events): MountVolume.SetUp failed for volume 'kube-api-access-l4bmj' : write /var/lib/kubelet/pods/4ceae193-438a-4884-ab43-2fce07363d0f/volumes/kubernetes.io~projected /kube-api-access-l4bmj/..2022_10_27_18_33_02.822981758/ca.crt: no space left on device
 
+Warning  FailedMount  5s    kubelet            MountVolume.SetUp failed for volume "kube-api-access-nn4gr" : write /var/lib/kubelet/pods/626aae91-4a34-4e0c-a6da-4ae49b8962b6/volumes/kubernetes.io~projected/kube-api-access-nn4gr/..2024_03_27_03_37_23.3496397714/ca.crt: no space left on device
+
 # Repro:
     resources:
       requests:
